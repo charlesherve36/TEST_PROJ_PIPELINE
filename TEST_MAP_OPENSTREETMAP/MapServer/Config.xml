@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WebGIS>
+  <MapService>
+  <!--  <UserPassString>BpKmuMC7oqAkAGBrOXav5r7AjpXWaQO9UjpTHs4mTnBWR0VyUPaUzvNi1/FQpowo8bTxf9g/aluSv1/enH8dUC+BL5aI6pJi1XB3XhObouYkuPDF5P1tQynWXyz6nZLtbtPLT6w1AHbQTdSWxd5TPCftjjcSvjAgAcSCBG6zBSt8Z6GrckFLtpkvHkEtf82EDTWaJbAfRvZEXXjLdCZJ5wZ+rkqLsbJIkYv26sRpT44q8yxrY20h9RGFVrIub77QCkXmHtD2GDBg3kYm0D3t1F0IdEmnvAgl5j9NSrAoNatY+c6pYFuvY9PxwA61Hyc3aik0nY3o319Gko/ycy0tJQYtcrJqmLAZWZ9B25xH3PU=</UserPassString> -->
+
+  <UserPassString>A6jyNe1a62TeAm8saE1dpLGXO/HqS0geKccOl9c9EIlYu6GDyyPL6EGeucg/X3v3If6KSNUgImcvb3BAEsnGHGXY8E3XxUWWroL8SpClcv3eXWe1tWOnPed1CniSmUB4LZC4f+G2WBLHv2uc0DO5meGKiundIho3bOJ+zSvHaxsXjGISY8q4JvrwKhbiD6ITWfUH4c0RsT9y67hX8ZXaD56fbdt95DHfDtrYQzm5eljzDdkin6CbO16vKjKUp8cV5sGrBbHeTdhM6aWqmIhVNxPp/5cCWzCcDWqZR2Z0vRX/MJWk53Bqs1Km6b/pXpN4GG1jamyh8Lt6lJobcCOPg3bKop/Ah+2PwUYZzFFmhBo=</UserPassString>
+    <ConnectionString>http://devcntig.com/sgspws/sgspws.asmx</ConnectionString>	  
+	  <Resource>Public\DGIR\DGIR_NATIONAL_02042025.cfg</Resource> 
+  </MapService>
+  <WebSite>
+    <Banner Enable="True">
+      <Title>
+      </Title>
+    </Banner>
+    <SiteTitle Enable="SampleTest" />
+    <TableOfContents Enable="true" />
+    <Toolbar Enable="true" />
+    <Scalebar Enable="true" />
+    <Levelbar Enable="true" />
+    <Compass Enable="true" />
+    <UseCache Enable="true" />
+    <UseEdit Enable="True" />
+    <IsFeatureService Enable="True" />
+    <DefaultLayers>
+      <OpenStreetMap />
+    </DefaultLayers>
+  </WebSite>
+</WebGIS>

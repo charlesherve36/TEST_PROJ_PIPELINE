@@ -1,0 +1,124 @@
+﻿.toolbar
+{
+    height: 100%;
+    width: 0px;
+    position: fixed;
+    z-index: 32767;
+    background-color: #FFFFFF;
+    overflow: hidden;
+    transition: 0.5s;
+    margin-top: 50px;
+    top: 0;
+	right: 0;
+	float: left;
+}
+.toolbartitle
+{
+	height: 40px;
+	width: 100%;
+	background: #C0C0C0;
+	float: left;
+}
+.toolbar h2
+{
+	color: #FFFFFF;
+	font-size: 20px;
+	margin-top: 8px;
+	margin-left: 20px;
+	float: left;
+}
+.toolbartitle img
+{
+	float: right;
+	margin-right: 10px;
+	height: 30px;
+	width: 30px;
+	margin-top: 5px;
+}
+#LayerInfo
+{
+	top: 50px;
+	width: 100%;
+	height: 600px;
+	float: left;
+	overflow: auto;
+}
+.footer
+{
+	 position: absolute;
+	 bottom: 5px;
+	 left: 20px;
+	 height: 30px;
+}
+#footer_line
+{
+	width: 100%;
+}
+.toolinfo
+{
+	top: 50px;
+	width: 100%;
+	float: left;
+}
+.template-picker
+{
+	float: left;
+}
+.legend-item
+{
+	width: 90px;
+	height: 80px;
+	cursor: pointer;
+    	border-radius: 5px;
+    	overflow: hidden;
+    	float: left;
+    	text-align : center;
+    	vertical-align: middle;
+}
+.legend-image
+{
+	margin-top: 15px;
+}
+.template-picker .selected
+{
+    background-color: #bbbbbb;
+}
+.bookmarkitem:nth-child(even)
+{
+	background-color: #DCDCDC;
+}
+.queryitem
+{
+	width: 100%;
+	height: 40px;
+	float: left;
+}
+.queryitem:nth-child(even)
+{
+	background-color: #DCDCDC;
+}
+.queryitemlabel
+{
+	font-size: 18px;
+	margin-top: 10px;
+	margin-left: 20px;
+	float: left;
+	width: 230px;
+	overflow: hidden;
+}
+#result_paging label
+{
+	font-size: 18px;
+	float: left;
+	margin-left: 1%;
+	cursor: pointer;
+}
+#result_paging label:hover
+{
+	text-decoration: underline;
+}
+#result_paging
+{
+	padding-left: 20px;
+	padding-top: 10px;
+}

@@ -1,0 +1,132 @@
+﻿html, body
+{
+    width: 100%;
+    height: 100%;
+    margin: 0px 0px 0px 0px;
+    border: 0;
+    float:left;
+}
+#headerNode {
+	height: 50px;
+	width: 100%;
+	background-color: #2E8457;
+	z-index: 32767;
+	float: left;
+}
+#headerNode h1 {
+	font-size: 36px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #FFF;
+	text-align: left;
+	margin-top: 5px;
+	margin-left: 40px;
+	float: left;
+}
+#headerNode #logo {
+	margin-top: 5px;
+	margin-left: 20px;
+	float: left;
+}
+#ToolGroup {
+	float: right;
+	margin-top: 10px;
+}
+#ToolGroup img {
+	float: left;
+	margin-right: 10px;
+}
+#mapNode {
+	top: 50px;
+	overflow: hidden;
+	position: absolute;
+}
+#tool {
+	position: absolute;
+	z-index: 32767;
+	width: 55px;
+	height: 100px;
+	float: left;
+	margin-top: 20px;
+	margin-left: 20px;
+}
+#tool img {
+	float: left;
+}
+#tool #Locate {
+	margin-left: 8px;
+	margin-top: 10px;
+}
+#compass {
+	position: absolute;
+	z-index: 32767;
+	float: right;
+}
+#copyright {
+    position: absolute;
+    bottom : 1em;
+    left : 50%;
+    margin-left : -125px;
+    z-index: 32767;
+}
+#index_map {
+	position: absolute;
+	right: 5px;
+	bottom: 5px;
+	z-index: 32767;
+}
+#Coordinate {
+	position: absolute;
+	right: 5px;
+	top: 5px;
+	z-index: 32764;
+	color: white;
+	font-size: 15px;
+	text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+}
+#compass
+{
+	z-index: 32764;
+}
+input[type="checkbox"] {
+    display:none;
+}
+input[type="checkbox"] + label span {
+    display:inline-block;
+    width:19px;
+    height:19px;
+    margin:-1px 4px 0 0;
+    vertical-align:middle;
+    background:url(../images/hook2.png) no-repeat;
+    cursor:pointer;
+}
+input[type="checkbox"]:checked + label span {
+    background:url(../images/hook.png) no-repeat;
+}
+
+input[type="radio"] {
+    display:none;
+}
+input[type="radio"] + label span {
+    display:inline-block;
+    width:19px;
+    height:19px;
+    margin:-1px 4px 0 0;
+    vertical-align:middle;
+    background:url(../images/o2.png) no-repeat;
+    cursor:pointer;
+}
+input[type="radio"]:checked + label span {
+    background:url(../images/o.png) no-repeat;
+}
+.textlayer
+{
+	cursor: default;
+	text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white;
+}
+.printpreview
+{
+	background-color: Blue;
+	border-style: solid;
+	border-color: Blue;
+	opacity: 0.5;
+}

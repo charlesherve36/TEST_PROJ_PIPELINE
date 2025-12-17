@@ -1,0 +1,56 @@
+﻿#legends {
+    height: 17.1cm;
+    width: 4.8cm;
+    top: 2.4cm;
+    right: 2.5cm;
+}
+
+.compass {
+    position: absolute;
+    top: 2.5cm;
+    left: 2.5cm;
+    width: 1.5cm;
+    height: 1.5cm;
+}
+
+
+.title {
+    position: absolute;
+    font-size: 1.3cm;
+    font-weight: bold;
+    font-family: "Times New Roman", Times, serif;
+    top: 0.7cm;
+}
+
+#scalebar {
+    bottom: 2.0cm;
+    left: 3.1cm;
+}
+
+.map-img {
+    position: absolute;
+    border: 0.05cm solid black;
+    left: 2.3cm;
+    top: 2.2cm;
+    height: 17.55cm;
+    width: 25.245cm;
+}
+
+.border {
+    position: absolute;
+    border: 0.08cm solid black;
+    left: 1.188cm;
+    top: 0.75cm;
+    height: 19.32cm;
+    width: 27.324cm;
+}
+
+#content {
+    position: absolute;
+    width: 29.7cm;
+    height: 20.8cm;
+    background: white;
+    display: block;
+    margin: 0;
+    border: 0.05cm dashed black;
+}

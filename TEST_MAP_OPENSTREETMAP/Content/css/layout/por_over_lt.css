@@ -1,0 +1,63 @@
+﻿/*
+    common portait style
+*/
+.border {
+    position: absolute;
+    border: 0.15cm solid black;
+    left: 0.74cm;
+    top: 1.188cm;
+    height: 27.324cm;
+    width: 19.32cm;
+}
+
+#content {
+    position: absolute;
+    width: 21cm;
+    height: 29.7cm;
+    background: white;
+    display: block;
+    margin: 0;
+    border: 1px dashed black;
+}
+
+.title {
+    position: absolute;
+    font-size: 34pt;
+    font-weight: bold;
+    font-family: "Times New Roman", Times, serif;
+    top: 1.35cm;
+}
+
+
+
+/*
+    template specific style
+*/
+#legends {
+    height: 3.5cm;
+    width: 17.60cm;
+    bottom: 1.5cm;
+    left: 1.7cm;
+}
+
+.compass {
+    width: 2.5cm;
+    height: 2.5cm;
+    position: absolute;
+    top: 3.5cm;
+    left: 1.7cm;
+}
+
+#scalebar {
+    bottom: 6.5cm;
+    right: 3.2cm;
+}
+
+.map-img {
+    position: absolute;
+    border: 0.05cm solid black;
+    left: 1.575cm;
+    top: 3cm;
+    height: 25.3cm;
+    width: 17.85cm;
+}

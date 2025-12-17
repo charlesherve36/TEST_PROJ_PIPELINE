@@ -1,0 +1,142 @@
+﻿html, body
+{
+    width: 100%;
+    height: 100%;
+    margin: 0px 0px 0px 0px;
+    border: 0;
+    float:left;
+}
+hr
+{
+	height: 2px;
+	background-color: #000;
+}
+#headerNode {
+	height: 10%;
+	width: 100%;
+	z-index: 32767;
+	background-color: #2E8457;
+	float: left;
+}
+#headerNode h1 {
+	font-size: 80pt;
+	color: #FFF;
+	text-align: left;
+	margin-top: 2%;
+	margin-left: 10px;
+	float: left;
+}
+#headerNode #logo {
+	height: 75%;
+	width: 12%;
+	max-height: 100%;
+	max-width: 100%;
+	margin-top: 2%;
+	margin-left: 2%;
+	float: left;
+}
+#ToolGroup {
+	float: right;
+	margin-top: 3%;
+	height: 100%;
+}
+#ToolGroup img {
+	float: left;
+	margin-right: 10px;
+}
+#mapNode {
+	top: 10%;
+	position: absolute;
+}
+#tool {
+	position: absolute;
+	z-index: 32767;
+	width: 39px;
+	height: 90px;
+	float: left;
+	margin-top: 10px;
+	margin-left: 10px;
+}
+#tool img {
+	float: left;
+}
+#tool #Locate {
+	margin-left: 8px;
+	margin-top: 10px;
+}
+#MobileLeftTool {
+	position: absolute;
+	z-index: 32767;
+	width: 12%;
+	height: 20%;
+	float: left;
+	margin-left: 2%;
+	margin-top: 3%;
+}
+#MobileLeftTool img 
+{
+	width: 84%;
+	height: 30%;
+	max-height: 100%;
+	max-width: 100%;
+	margin-bottom: 10%;
+}
+#compass {
+	position: absolute;
+	z-index: 32760;
+	float: right;
+	right: 2%;
+	top: 2%;
+	width: 30%;
+	height: 20%;
+	max-height: 100%;
+	max-width: 100%;
+}
+#copyright {
+    position: absolute;
+    bottom : 1em;
+    left : 50%;
+    margin-left : -125px;
+    z-index: 32767;
+}
+#index_map {
+	position: absolute;
+	right: 5px;
+	bottom: 5px;
+	z-index: 32767;
+}
+
+input[type="checkbox"]
+{
+	height: 50px;
+	width: 50px;
+}
+input[type="radio"]
+{
+	height: 50px;
+	width: 50px;
+}
+input[type="button"]
+{
+	font-size: 30pt;
+}
+input[type="text"]
+{
+	font-size: 35pt;
+}
+label
+{
+	font-size: 35pt;
+}
+span
+{
+	font-size: 35pt;
+}
+select
+{
+	font-size: 35pt;
+}
+.textlayer
+{
+	text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white;
+}

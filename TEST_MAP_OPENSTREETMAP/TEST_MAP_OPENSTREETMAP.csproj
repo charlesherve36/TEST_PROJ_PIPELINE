@@ -1,0 +1,606 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{75F73E03-2102-413D-AD5A-CBE82E757F25}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TEST_MAP_OPENSTREETMAP</RootNamespace>
+    <AssemblyName>TEST_MAP_OPENSTREETMAP</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=0.85.5.452, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="JsonLibrary, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\JsonLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="KmlLibrary, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\KmlLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.2.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.9.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.9\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.9\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Code\KmlProxy.ashx.cs" />
+    <Content Include="App_Code\Layout.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Content>
+    <Compile Include="App_Code\proxy.ashx.cs" />
+    <Content Include="App_Code\SGSAgent.cs" />
+    <Content Include="App_Code\SGSConfig.cs" />
+    <Content Include="App_Code\SGWAgent.cs" />
+    <Content Include="App_Code\SGWConfig.cs" />
+    <Content Include="App_Code\SGWGeometry.cs" />
+    <Content Include="App_Code\SGWXMLAgent.cs" />
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\CodingLibrary.dll" />
+    <Content Include="bin\CommonObject.dll" />
+    <Content Include="bin\ConnectionObject.dll" />
+    <Content Include="bin\ICSharpCode.SharpZipLib.dll" />
+    <Content Include="bin\Interop.MSXML2.dll" />
+    <Content Include="bin\Interop.SGCore.dll" />
+    <Content Include="bin\Interop.SGDataAccess.dll" />
+    <Content Include="bin\Interop.SGGML.dll" />
+    <Content Include="bin\Interop.SGRender.dll" />
+    <Content Include="bin\Interop.SGSFCOMS.dll" />
+    <Content Include="bin\JsonLibrary.dll" />
+    <Content Include="bin\KmlLibrary.dll" />
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-grid.rtl.css" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\bootstrap-utilities.css" />
+    <Content Include="Content\bootstrap-utilities.min.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\bootstrap.rtl.css" />
+    <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Content\css\InfoWindow.css" />
+    <Content Include="Content\css\layout\land_over_lb.css" />
+    <Content Include="Content\css\layout\land_over_lt.css" />
+    <Content Include="Content\css\layout\land_stack_lb.css" />
+    <Content Include="Content\css\layout\land_stack_lt.css" />
+    <Content Include="Content\css\layout\por_over_lb.css" />
+    <Content Include="Content\css\layout\por_over_lt.css" />
+    <Content Include="Content\css\layout\por_stack_lb.css" />
+    <Content Include="Content\css\layout\por_stack_lt.css" />
+    <Content Include="Content\css\main.css" />
+    <Content Include="Content\css\map.css" />
+    <Content Include="Content\css\Mobile_main.css" />
+    <Content Include="Content\css\Mobile_right_tool.css" />
+    <Content Include="Content\css\Mobile_Scalebar.css" />
+    <Content Include="Content\css\righttool.css" />
+    <Content Include="Content\css\Scalebar.css" />
+    <Content Include="Content\images\030_03.png" />
+    <Content Include="Content\images\3.2\001_01.png" />
+    <Content Include="Content\images\3.2\001_02.png" />
+    <Content Include="Content\images\3.2\001_03.png" />
+    <Content Include="Content\images\3.2\025_01.png" />
+    <Content Include="Content\images\3.2\Banner_01.png" />
+    <Content Include="Content\images\3.2\Banner_02.png" />
+    <Content Include="Content\images\3.2\Banner_03.png" />
+    <Content Include="Content\images\3.2\Bar\Bar.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_01.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_02.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_03.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_All.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_in.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_out.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_o_in.png" />
+    <Content Include="Content\images\3.2\Bar\Bar_o_out.png" />
+    <Content Include="Content\images\3.2\Bar\Pan.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_donw.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_L.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_o_donw.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_o_L.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_o_R.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_o_up.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_R.png" />
+    <Content Include="Content\images\3.2\Bar\Pan_up.png" />
+    <Content Include="Content\images\3.2\combined\fullextent.png" />
+    <Content Include="Content\images\3.2\combined\indexview.png" />
+    <Content Include="Content\images\3.2\combined\inspect.png" />
+    <Content Include="Content\images\3.2\combined\laststep.png" />
+    <Content Include="Content\images\3.2\combined\measure.png" />
+    <Content Include="Content\images\3.2\combined\nextstep.png" />
+    <Content Include="Content\images\3.2\combined\pan.png" />
+    <Content Include="Content\images\3.2\combined\pos.png" />
+    <Content Include="Content\images\3.2\combined\process.png" />
+    <Content Include="Content\images\3.2\combined\query.png" />
+    <Content Include="Content\images\3.2\combined\tele.png" />
+    <Content Include="Content\images\3.2\combined\zoomin.png" />
+    <Content Include="Content\images\3.2\combined\zoomout.png" />
+    <Content Include="Content\images\3.2\common images\banner\Banner-2.png" />
+    <Content Include="Content\images\3.2\common images\banner\Banner.png" />
+    <Content Include="Content\images\3.2\common images\compass\compass.png" />
+    <Content Include="Content\images\3.2\common images\copyright\Copyright.png" />
+    <Content Include="Content\images\3.2\common images\logo\logo.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\bar_01.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\bar_02.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\bar_03.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\bar_04.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\bar_05.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\bar_06.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\Pan.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\Pan_01.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\Pan_02.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\Pan_03.png" />
+    <Content Include="Content\images\3.2\common images\pan tool\Pan_04.png" />
+    <Content Include="Content\images\3.2\Foot.png" />
+    <Content Include="Content\images\3.2\icon02_01.png" />
+    <Content Include="Content\images\3.2\icon02_02.png" />
+    <Content Include="Content\images\3.2\icon02_03.png" />
+    <Content Include="Content\images\3.2\icon02_04.png" />
+    <Content Include="Content\images\3.2\icon02_05.png" />
+    <Content Include="Content\images\3.2\icon02_06.png" />
+    <Content Include="Content\images\3.2\icon02_07.png" />
+    <Content Include="Content\images\3.2\icon02_08.png" />
+    <Content Include="Content\images\3.2\icon02_09.png" />
+    <Content Include="Content\images\3.2\icon02_10.png" />
+    <Content Include="Content\images\3.2\icon02_11.png" />
+    <Content Include="Content\images\3.2\icon02_12.png" />
+    <Content Include="Content\images\3.2\icon02_O_01.png" />
+    <Content Include="Content\images\3.2\icon02_O_02.png" />
+    <Content Include="Content\images\3.2\icon02_O_03.png" />
+    <Content Include="Content\images\3.2\icon02_O_04.png" />
+    <Content Include="Content\images\3.2\icon02_O_05.png" />
+    <Content Include="Content\images\3.2\icon02_O_06.png" />
+    <Content Include="Content\images\3.2\icon02_O_07.png" />
+    <Content Include="Content\images\3.2\icon02_O_08.png" />
+    <Content Include="Content\images\3.2\icon02_O_09.png" />
+    <Content Include="Content\images\3.2\icon02_O_10.png" />
+    <Content Include="Content\images\3.2\icon02_O_11.png" />
+    <Content Include="Content\images\3.2\icon02_O_12.png" />
+    <Content Include="Content\images\3.2\javascript TOC\Bookmark.png" />
+    <Content Include="Content\images\3.2\javascript TOC\Bookmark2.png" />
+    <Content Include="Content\images\3.2\javascript TOC\layers.png" />
+    <Content Include="Content\images\3.2\javascript TOC\layers2.png" />
+    <Content Include="Content\images\3.2\javascript TOC\window2.png" />
+    <Content Include="Content\images\3.2\javascript TOC\window3.jpg" />
+    <Content Include="Content\images\3.2\javascript TOC\window4.png" />
+    <Content Include="Content\images\3.2\javascript TOC\window6.png" />
+    <Content Include="Content\images\3.2\JS_Tools\04.png" />
+    <Content Include="Content\images\3.2\JS_Tools\05.png" />
+    <Content Include="Content\images\3.2\JS_Tools\08.png" />
+    <Content Include="Content\images\3.2\JS_Tools\09.png" />
+    <Content Include="Content\images\3.2\JS_Tools\10.png" />
+    <Content Include="Content\images\3.2\JS_Tools\11.png" />
+    <Content Include="Content\images\3.2\JS_Tools\12.png" />
+    <Content Include="Content\images\3.2\JS_Tools\13.png" />
+    <Content Include="Content\images\3.2\JS_Tools\14.png" />
+    <Content Include="Content\images\3.2\JS_Tools\15.png" />
+    <Content Include="Content\images\3.2\JS_Tools\16.png" />
+    <Content Include="Content\images\3.2\JS_Tools\17.png" />
+    <Content Include="Content\images\3.2\JS_Tools\24.png" />
+    <Content Include="Content\images\3.2\JS_Tools\25.png" />
+    <Content Include="Content\images\3.2\JS_Tools\26.png" />
+    <Content Include="Content\images\3.2\JS_Tools\print.png" />
+    <Content Include="Content\images\3.2\logo.png" />
+    <Content Include="Content\images\3.2\Server-website_02.png" />
+    <Content Include="Content\images\3.2\Supergeo.png" />
+    <Content Include="Content\images\3.2\window\box_BG02_01.png" />
+    <Content Include="Content\images\3.2\window\box_BG02_02.png" />
+    <Content Include="Content\images\3.2\window\box_BG02_03.png" />
+    <Content Include="Content\images\3.2\window\box_BG_01.png" />
+    <Content Include="Content\images\3.2\window\box_BG_02.png" />
+    <Content Include="Content\images\3.2\window\box_BG_03.png" />
+    <Content Include="Content\images\3.2\window\but_01.png" />
+    <Content Include="Content\images\3.2\window\but_02.png" />
+    <Content Include="Content\images\3.2\window\but_03.png" />
+    <Content Include="Content\images\3.2\window\Title_BG.png" />
+    <Content Include="Content\images\3.2\window\Title_DE.png" />
+    <Content Include="Content\images\3.2\window\word_01.png" />
+    <Content Include="Content\images\3.2\window\word_02.png" />
+    <Content Include="Content\images\3.2\window\word_03.png" />
+    <Content Include="Content\images\3.2\window\跳出視窗.png" />
+    <Content Include="Content\images\32.png" />
+    <Content Include="Content\images\compass.png" />
+    <Content Include="Content\images\Copyright.png" />
+    <Content Include="Content\images\down.png" />
+    <Content Include="Content\images\hook.png" />
+    <Content Include="Content\images\hook2.png" />
+    <Content Include="Content\images\IMG_11052016_134506.png" />
+    <Content Include="Content\images\IMG_11052016_134522.png" />
+    <Content Include="Content\images\input.png" />
+    <Content Include="Content\images\layout\land_over_lb.png" />
+    <Content Include="Content\images\layout\land_over_lt.png" />
+    <Content Include="Content\images\layout\land_stack_lb.png" />
+    <Content Include="Content\images\layout\land_stack_lt.png" />
+    <Content Include="Content\images\layout\por_over_lb.png" />
+    <Content Include="Content\images\layout\por_over_lt.png" />
+    <Content Include="Content\images\layout\por_stack_lb.png" />
+    <Content Include="Content\images\layout\por_stack_lt.png" />
+    <Content Include="Content\images\layout\scalebar.png" />
+    <Content Include="Content\images\layout\scalebar_black.png" />
+    <Content Include="Content\images\layout\scalebar_white.png" />
+    <Content Include="Content\images\logo earth.png" />
+    <Content Include="Content\images\logo with border.jpg" />
+    <Content Include="Content\images\mobile.jpg" />
+    <Content Include="Content\images\Mobile_MainTool\Bookmark.png" />
+    <Content Include="Content\images\Mobile_MainTool\bookmark44-%282%29.png" />
+    <Content Include="Content\images\Mobile_MainTool\Edit.png" />
+    <Content Include="Content\images\Mobile_MainTool\Find.png" />
+    <Content Include="Content\images\Mobile_MainTool\Geo-process.png" />
+    <Content Include="Content\images\Mobile_MainTool\Layers.png" />
+    <Content Include="Content\images\Mobile_MainTool\Measure.png" />
+    <Content Include="Content\images\Mobile_MainTool\Mobile-layers50.png" />
+    <Content Include="Content\images\Mobile_MainTool\paper6-%281%29.png" />
+    <Content Include="Content\images\Mobile_MainTool\Print.png" />
+    <Content Include="Content\images\Mobile_MainTool\script.png" />
+    <Content Include="Content\images\Mobile_MainTool\search100.png" />
+    <Content Include="Content\images\Mobile_MainTool\set-square1-%281%29.png" />
+    <Content Include="Content\images\Mobile_MainTool\toolbox2.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Clean-All30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Collapse-All30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Edit-feature.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Execute30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\input30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Locate.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Popup.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Print30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Redo30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Reset.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Result.png" />
+    <Content Include="Content\images\Mobile_OtherTool\rounded54.png" />
+    <Content Include="Content\images\Mobile_OtherTool\search25.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Trash25.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Undo30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Unfold-All30.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Zoom-in.png" />
+    <Content Include="Content\images\Mobile_OtherTool\Zoom-out.png" />
+    <Content Include="Content\images\mobile_Tool.png" />
+    <Content Include="Content\images\o.png" />
+    <Content Include="Content\images\o2.png" />
+    <Content Include="Content\images\PC_MainTool\Bookmark.png" />
+    <Content Include="Content\images\PC_MainTool\bookmark44.png" />
+    <Content Include="Content\images\PC_MainTool\Edit.png" />
+    <Content Include="Content\images\PC_MainTool\Find.png" />
+    <Content Include="Content\images\PC_MainTool\Geo-process.png" />
+    <Content Include="Content\images\PC_MainTool\home4.png" />
+    <Content Include="Content\images\PC_MainTool\layer8.png" />
+    <Content Include="Content\images\PC_MainTool\Layers.png" />
+    <Content Include="Content\images\PC_MainTool\Measure.png" />
+    <Content Include="Content\images\PC_MainTool\Print.png" />
+    <Content Include="Content\images\PC_OtherTool\32.png" />
+    <Content Include="Content\images\PC_OtherTool\Add.png" />
+    <Content Include="Content\images\PC_OtherTool\Clean-All20.png" />
+    <Content Include="Content\images\PC_OtherTool\Collapse-All20.png" />
+    <Content Include="Content\images\PC_OtherTool\Execute20.png" />
+    <Content Include="Content\images\PC_OtherTool\Go-Search.png" />
+    <Content Include="Content\images\PC_OtherTool\Index-map.png" />
+    <Content Include="Content\images\PC_OtherTool\input20.png" />
+    <Content Include="Content\images\PC_OtherTool\Navigate_01.png" />
+    <Content Include="Content\images\PC_OtherTool\Navigate_02.png" />
+    <Content Include="Content\images\PC_OtherTool\Navigate_03.png" />
+    <Content Include="Content\images\PC_OtherTool\Print20.png" />
+    <Content Include="Content\images\PC_OtherTool\Redo.png" />
+    <Content Include="Content\images\PC_OtherTool\Redo2.png" />
+    <Content Include="Content\images\PC_OtherTool\Result20.png" />
+    <Content Include="Content\images\PC_OtherTool\Trash.png" />
+    <Content Include="Content\images\PC_OtherTool\Undo.png" />
+    <Content Include="Content\images\PC_OtherTool\Unfold-All20.png" />
+    <Content Include="Content\images\result.png" />
+    <Content Include="Content\images\right-arrow-of-straight-lines.png" />
+    <Content Include="Content\images\right.png" />
+    <Content Include="Content\images\SuperGeo_logo.png" />
+    <Content Include="Content\scripts\AjaxAgent.js" />
+    <Content Include="Content\scripts\ArcGISOnline.js" />
+    <Content Include="Content\scripts\AttributeInspector.js" />
+    <Content Include="Content\scripts\Bing.js" />
+    <Content Include="Content\scripts\BingTiledLayer.js" />
+    <Content Include="Content\scripts\Bookmark.js" />
+    <Content Include="Content\scripts\CachedLayer.js" />
+    <Content Include="Content\scripts\Compass.js" />
+    <Content Include="Content\scripts\Controls.js" />
+    <Content Include="Content\scripts\CoordSys.js" />
+    <Content Include="Content\scripts\CSVLayer.js" />
+    <Content Include="Content\scripts\CustomOperation.js" />
+    <Content Include="Content\scripts\Draw.js" />
+    <Content Include="Content\scripts\DynamicLayer.js" />
+    <Content Include="Content\scripts\Edit.js" />
+    <Content Include="Content\scripts\EditOperation.js" />
+    <Content Include="Content\scripts\ext\Base.js" />
+    <Content Include="Content\scripts\ext\BingTiledLayer.js" />
+    <Content Include="Content\scripts\ext\Draw.js" />
+    <Content Include="Content\scripts\ext\FeatureLayer.js" />
+    <Content Include="Content\scripts\ext\Geometry.js" />
+    <Content Include="Content\scripts\ext\GFX.js" />
+    <Content Include="Content\scripts\ext\Graphic.js" />
+    <Content Include="Content\scripts\ext\GraphicsLayer.js" />
+    <Content Include="Content\scripts\ext\Infowindow.js" />
+    <Content Include="Content\scripts\ext\LabelLayer.js" />
+    <Content Include="Content\scripts\ext\Layer.js" />
+    <Content Include="Content\scripts\ext\Navigation.js" />
+    <Content Include="Content\scripts\ext\OperationBase.js" />
+    <Content Include="Content\scripts\ext\Renderer.js" />
+    <Content Include="Content\scripts\ext\Request.js" />
+    <Content Include="Content\scripts\ext\SnappingManager.js" />
+    <Content Include="Content\scripts\ext\Symbol.js" />
+    <Content Include="Content\scripts\ext\Tasks.js" />
+    <Content Include="Content\scripts\ext\TiledLayer.js" />
+    <Content Include="Content\scripts\ext\UndoManager.js" />
+    <Content Include="Content\scripts\FeatureLayer.js" />
+    <Content Include="Content\scripts\Framework.js" />
+    <Content Include="Content\scripts\FX.js" />
+    <Content Include="Content\scripts\GeoJSONLayer.js" />
+    <Content Include="Content\scripts\Geometry.js" />
+    <Content Include="Content\scripts\GFX.js" />
+    <Content Include="Content\scripts\Google.js" />
+    <Content Include="Content\scripts\Graphic.js" />
+    <Content Include="Content\scripts\GraphicsLayer.js" />
+    <Content Include="Content\scripts\GroupLayer.js" />
+    <Content Include="Content\scripts\Infowindow.js" />
+    <Content Include="Content\scripts\KMLLayer.js" />
+    <Content Include="Content\scripts\LabelLayer.js" />
+    <Content Include="Content\scripts\Layer.js" />
+    <Content Include="Content\scripts\MapBase.js" />
+    <Content Include="Content\scripts\MapImageLayer.js" />
+    <Content Include="Content\scripts\MapLayer.js" />
+    <Content Include="Content\scripts\Matrix.js" />
+    <Content Include="Content\scripts\Mercator.js" />
+    <Content Include="Content\scripts\Navigate.js" />
+    <Content Include="Content\scripts\OpenStreetMap.js" />
+    <Content Include="Content\scripts\OperationBase.js" />
+    <Content Include="Content\scripts\OSMLayer.js" />
+    <Content Include="Content\scripts\Overview.js" />
+    <Content Include="Content\scripts\PrintTool.js" />
+    <Content Include="Content\scripts\Process.js" />
+    <Content Include="Content\scripts\Query.js" />
+    <Content Include="Content\scripts\Renderer.js" />
+    <Content Include="Content\scripts\Request.js" />
+    <Content Include="Content\scripts\SnappingManager.js" />
+    <Content Include="Content\scripts\Symbol.js" />
+    <Content Include="Content\scripts\Tasks.js" />
+    <Content Include="Content\scripts\TemplatePicker.js" />
+    <Content Include="Content\scripts\TileLayer.js" />
+    <Content Include="Content\scripts\ToolControls.js" />
+    <Content Include="Content\scripts\Tracker.js" />
+    <Content Include="Content\scripts\UndoManager.js" />
+    <Content Include="Content\scripts\VectorTiledLayer.js" />
+    <Content Include="Content\scripts\WMSLayer.js" />
+    <Content Include="Content\scripts\WMTSLayer.js" />
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="MapServer\Agent.aspx" />
+    <Content Include="MapServer\Config.xml" />
+    <Content Include="Scripts\bootstrap.bundle.js" />
+    <Content Include="Scripts\bootstrap.bundle.min.js" />
+    <Content Include="Scripts\bootstrap.esm.js" />
+    <Content Include="Scripts\bootstrap.esm.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Content\css\vssver2.scc" />
+    <Content Include="Content\images\3.2\Thumbs.db" />
+    <Content Include="Content\images\3.2\window\Thumbs.db" />
+    <Content Include="Content\images\layout\Thumbs.db" />
+    <Content Include="Content\images\Mobile_MainTool\Thumbs.db" />
+    <Content Include="Content\images\Mobile_OtherTool\Thumbs.db" />
+    <Content Include="Content\images\PC_MainTool\Thumbs.db" />
+    <Content Include="Content\images\PC_OtherTool\Thumbs.db" />
+    <Content Include="Content\images\Thumbs.db" />
+    <Content Include="Content\images\vssver2.scc" />
+    <Content Include="Content\scripts\vssver2.scc" />
+    <None Include="Scripts\jquery-3.7.0.intellisense.js" />
+    <Content Include="Scripts\jquery-3.7.0.js" />
+    <Content Include="Scripts\jquery-3.7.0.min.js" />
+    <Content Include="Scripts\jquery-3.7.0.slim.js" />
+    <Content Include="Scripts\jquery-3.7.0.slim.min.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\Home\About.cshtml" />
+    <Content Include="Views\Home\Contact.cshtml" />
+    <Content Include="Views\Home\Index.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Content\images\3.2\resources\" />
+    <Folder Include="Models\" />
+    <Folder Include="NewFolder1\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\bootstrap.rtl.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <None Include="packages.config" />
+    <Content Include="Scripts\bootstrap.min.js.map" />
+    <Content Include="Scripts\bootstrap.js.map" />
+    <Content Include="Scripts\bootstrap.esm.min.js.map" />
+    <Content Include="Scripts\bootstrap.esm.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.min.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.js.map" />
+    <Content Include="Scripts\jquery-3.7.0.slim.min.map" />
+    <Content Include="Scripts\jquery-3.7.0.min.map" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>52810</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52810/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Ce projet fait référence à des packages NuGet qui sont manquants sur cet ordinateur. Utilisez l'option de restauration des packages NuGet pour les télécharger. Pour plus d'informations, consultez http://go.microsoft.com/fwlink/?LinkID=322105. Le fichier manquant est : {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

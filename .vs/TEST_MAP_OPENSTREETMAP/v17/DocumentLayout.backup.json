@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\DAGO\\2025\\TEST_MAP_OPENSTREETMAP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75F73E03-2102-413D-AD5A-CBE82E757F25}|TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP.csproj|f:\\dago\\2025\\test_map_openstreetmap\\test_map_openstreetmap\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{75F73E03-2102-413D-AD5A-CBE82E757F25}|TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP.csproj|solutionrelative:test_map_openstreetmap\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75F73E03-2102-413D-AD5A-CBE82E757F25}|TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP.csproj|F:\\DAGO\\2025\\TEST_MAP_OPENSTREETMAP\\test_map_openstreetmap\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75F73E03-2102-413D-AD5A-CBE82E757F25}|TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP.csproj|solutionrelative:test_map_openstreetmap\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\DAGO\\2025\\TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TEST_MAP_OPENSTREETMAP\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\DAGO\\2025\\TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TEST_MAP_OPENSTREETMAP\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T18:27:53.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\DAGO\\2025\\TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TEST_MAP_OPENSTREETMAP\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\DAGO\\2025\\TEST_MAP_OPENSTREETMAP\\TEST_MAP_OPENSTREETMAP\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TEST_MAP_OPENSTREETMAP\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:27:35.591Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
